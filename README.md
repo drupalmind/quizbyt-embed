@@ -1,0 +1,63 @@
+# QuizByt embed
+
+Free, self-marking quizzes and interactive lessons from [QuizByt](https://app.quizbyt.com) on your own website. Give a class, a subject and a topic, and you get a quiz or a lesson your students can use right on your page. They need no account, you need no API key, and the embed sets no cookies.
+
+It covers Class 1 to 10, IGCSE, O Level and A Level, in Mathematics, Science, English, Computer Science, Physics, Chemistry and Biology.
+
+## Pick your way in
+
+| You have | Use | Guide |
+|---|---|---|
+| A WordPress site | The plugin: a block, a shortcode and a picker | [`wordpress/quizbyt`](wordpress/quizbyt/) |
+| Any other site (Wix, Squarespace, Blogger, Google Sites, plain HTML) | One script tag | [docs/embed.md](docs/embed.md#2-one-script-tag-for-any-site) |
+| A site that blocks scripts | A plain iframe | [docs/embed.md](docs/embed.md#3-a-plain-iframe) |
+| An app or a learning platform | The JSON API, with samples in nine languages | [docs/api.md](docs/api.md) |
+
+## Quick start
+
+**WordPress:**
+
+```
+[quizbyt class="class-5" subject="mathematics" topic="decimals" type="quiz"]
+```
+
+**Any site:**
+
+```html
+<div class="quizbyt-embed" data-class="class-5" data-subject="mathematics"
+     data-topic="decimals" data-type="lesson"></div>
+<script src="https://app.quizbyt.com/embed.js" async></script>
+```
+
+**Find a topic:** every class, subject and topic id is listed in [`catalog.json`](https://app.quizbyt.com/embed/catalog.json). The WordPress plugin and [app.quizbyt.com/embed](https://app.quizbyt.com/embed) have pickers, so you don't have to read it yourself.
+
+## Install the WordPress plugin
+
+1. Download this repository as a zip, or clone it.
+2. Zip the `wordpress/quizbyt` folder (or run `./build.sh`, which writes `dist/quizbyt.zip`).
+3. In WordPress, go to Plugins > Add New > Upload Plugin, choose the zip, and activate it.
+4. Add the **QuizByt quiz or lesson** block, or use Settings > QuizByt to pick a topic and copy its shortcode.
+
+## What's in this repository
+
+```
+wordpress/quizbyt/   the WordPress plugin (PHP, no build step)
+embed/               embed.js, the one-line script for any site
+docs/embed.md        every way to embed, with all the options
+docs/api.md          the full JSON API reference
+examples/api/        API samples: cURL, JavaScript, TypeScript, Python, PHP, Go, Java, Ruby, C#
+examples/html/       pages you can open in a browser
+```
+
+## The two rules
+
+1. **Credit stays.** Keep the "Quiz by QuizByt" line, linked. The plugin and the script add it for you.
+2. **API keys stay on your server.** The embeds need no key. If you use the API, never put your key in a page.
+
+## Support
+
+Write to info@quizbyt.com, or [open an issue](../../issues). Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licence
+
+MIT. See [LICENSE](LICENSE). The quizzes and lessons themselves belong to QuizByt and are shown under its [terms](https://app.quizbyt.com/terms).

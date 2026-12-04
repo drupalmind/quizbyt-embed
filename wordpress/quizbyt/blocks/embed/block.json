@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "quizbyt/embed",
+	"version": "1.0.0",
+	"title": "QuizByt quiz or lesson",
+	"category": "embed",
+	"icon": "welcome-learn-more",
+	"description": "A free self-marking quiz or an interactive lesson from QuizByt. Pick a class, a subject and a topic.",
+	"keywords": [ "quiz", "lesson", "school", "teacher", "quizbyt" ],
+	"textdomain": "quizbyt",
+	"attributes": {
+		"classId": { "type": "string", "default": "" },
+		"subject": { "type": "string", "default": "" },
+		"topic": { "type": "string", "default": "" },
+		"type": { "type": "string", "enum": [ "quiz", "lesson" ], "default": "quiz" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "file:./index.js"
+}

@@ -1,0 +1,10 @@
+.quizbyt-admin .quizbyt-lede{font-size:14px;max-width:720px}
+.quizbyt-picker{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:flex-end;margin:18px 0}
+.quizbyt-picker label{display:flex;flex-direction:column;gap:4px;font-weight:600}
+.quizbyt-picker select{min-width:220px}
+.quizbyt-picker fieldset{display:flex;gap:14px;align-items:center;border:0;padding:0}
+.quizbyt-picker legend{font-weight:600;float:left;margin-right:8px}
+.quizbyt-picker fieldset label{flex-direction:row;font-weight:400}
+.quizbyt-copy{display:flex;gap:8px;max-width:880px}
+.quizbyt-copy input,.quizbyt-copy textarea{flex:1;font-family:Menlo,Consolas,monospace;font-size:13px}
+#quizbyt-preview{max-width:880px;margin:10px 0 18px}

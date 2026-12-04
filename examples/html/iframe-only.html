@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuizByt iframe example</title>
+</head>
+<body>
+  <!-- For a site that does not allow scripts: a plain iframe. -->
+  <iframe src="https://app.quizbyt.com/embed/topic/class-5/mathematics/decimals/quiz"
+          title="QuizByt quiz: decimals" width="100%" height="640" loading="lazy"
+          style="border:0;max-width:720px;border-radius:16px"></iframe>
+  <p style="font:14px/1.5 sans-serif">Quiz by <a href="https://app.quizbyt.com/class-5/mathematics/decimals">QuizByt</a>: free lessons, quizzes and worksheets.</p>
+
+  <!-- Optional: let the frame fit its content. -->
+  <script>
+    addEventListener("message", function (e) {
+      if (e.data && e.data.quizbytHeight) {
+        document.querySelectorAll('iframe[src*="/embed/"]').forEach(function (f) {
+          if (f.contentWindow === e.source) f.style.height = e.data.quizbytHeight + "px";
+        });
+      }
+    });
+  </script>
+</body>
+</html>
