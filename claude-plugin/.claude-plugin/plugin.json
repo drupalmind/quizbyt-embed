@@ -1,7 +1,7 @@
 {
   "name": "quizbyt",
   "displayName": "QuizByt",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "QuizByt for teachers, schools, bloggers and developers. Find topics with notes and MCQs for Class 1 to 10, IGCSE, O Level and A Level, get the code to embed a free self-marking quiz or interactive lesson on any website or WordPress blog, and build with the QuizByt API. Ships the QuizByt MCP server; no account or key needed.",
   "author": {
     "name": "QuizByt",
@@ -24,6 +24,6 @@
     "igcse",
     "mcp"
   ],
-  "icon": "icon.png",
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://app.quizbyt.com/privacy"
 }
