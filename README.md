@@ -4,6 +4,12 @@ Free, self-marking quizzes and interactive lessons from [QuizByt](https://app.qu
 
 It covers Class 1 to 10, IGCSE, O Level and A Level, in Mathematics, Science, English, Computer Science, Physics, Chemistry and Biology.
 
+## See it on a real page
+
+A school's Class 1 maths page with a QuizByt lesson and quiz, each added with two lines of HTML. Try it live on [quizbyt.com](https://quizbyt.com/#try), or open [`examples/html/school-page.html`](examples/html/school-page.html).
+
+<p align="center"><img src="docs/screenshots/on-a-school-site.png" alt="A school website showing an embedded QuizByt lesson on subtraction to 20, then the quiz" width="760"> <img src="docs/screenshots/on-a-phone.png" alt="The same page on a phone" width="230"></p>
+
 ## Pick your way in
 
 | You have | Use | Guide |
@@ -46,7 +52,8 @@ embed/               embed.js, the one-line script for any site
 docs/embed.md        every way to embed, with all the options
 docs/api.md          the full JSON API reference
 examples/api/        API samples: cURL, JavaScript, TypeScript, Python, PHP, Go, Java, Ruby, C#
-examples/html/       pages you can open in a browser
+examples/html/       pages you can open in a browser (school-page.html is the one in the screenshot)
+docs/screenshots/    how an embed looks on a site
 ```
 
 ## The two rules
