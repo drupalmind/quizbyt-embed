@@ -8,7 +8,7 @@
  * data-type is "quiz" (default) or "lesson". data-quiz="<quiz id>" plays one
  * quiz by its id instead. Class, subject and topic ids are listed at
  * https://app.quizbyt.com/embed/catalog.json. No account, no cookies, no key.
- * Source and docs: https://github.com/quizbyt/quizbyt-embed
+ * Source and docs: https://github.com/drupalmind/quizbyt-embed
  */
 (function () {
   'use strict';

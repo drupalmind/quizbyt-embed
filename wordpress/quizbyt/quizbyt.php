@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       QuizByt: Free Quizzes and Interactive Lessons
- * Plugin URI:        https://github.com/quizbyt/quizbyt-embed
+ * Plugin URI:        https://github.com/drupalmind/quizbyt-embed
  * Description:       Put a free, self-marking QuizByt quiz or an interactive lesson in any post or page. Pick a class, a subject and a topic, and it is on your page. No account, no API key, no cookies.
  * Version:           1.0.0
  * Requires at least: 6.1

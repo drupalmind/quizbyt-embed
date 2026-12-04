@@ -1,5 +1,5 @@
 === QuizByt: Free Quizzes and Interactive Lessons ===
-Contributors: quizbyt
+Contributors: drupalmind
 Tags: quiz, education, lesson, school, teacher
 Requires at least: 6.1
 Tested up to: 6.7
