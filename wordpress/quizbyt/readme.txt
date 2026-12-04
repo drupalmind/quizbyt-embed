@@ -1,5 +1,5 @@
 === QuizByt ===
-Contributors: drupalmind
+Contributors: quizbyt
 Tags: quiz, education, lesson, school, teacher
 Requires at least: 6.1
 Tested up to: 7.1
