@@ -40,7 +40,7 @@ A school's Class 1 maths page with a QuizByt lesson and quiz, each added with tw
 
 ## Use QuizByt in Claude
 
-The QuizByt plugin for Claude finds topics, writes the embed code for your site, plans lessons from QuizByt material, and helps developers with the API. It uses the QuizByt MCP server at `https://app.quizbyt.com/mcp`, which is read-only and needs no account or key.
+The QuizByt plugin for Claude finds topics, writes the embed code for your site, plans lessons from QuizByt material, and helps developers with the API. It uses the QuizByt MCP server at `https://app.quizbyt.com/mcp`, which is read-only and needs no account or key. See [docs/mcp.md](docs/mcp.md) for its tools.
 
 **Claude Code:**
 
