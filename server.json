@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.drupalmind/quizbyt",
+  "title": "QuizByt",
+  "description": "Free school quizzes and lessons, Class 1 to A Level: find topics, read notes, get embed code.",
+  "repository": {
+    "url": "https://github.com/drupalmind/quizbyt-embed",
+    "source": "github"
+  },
+  "websiteUrl": "https://app.quizbyt.com/embed",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.quizbyt.com/mcp"
+    }
+  ]
+}
