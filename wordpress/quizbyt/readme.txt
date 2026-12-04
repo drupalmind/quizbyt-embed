@@ -1,10 +1,10 @@
-=== QuizByt: Free Quizzes and Interactive Lessons ===
+=== QuizByt ===
 Contributors: drupalmind
 Tags: quiz, education, lesson, school, teacher
 Requires at least: 6.1
-Tested up to: 6.7
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -70,6 +70,9 @@ The QuizByt API gives you the questions as JSON. See https://app.quizbyt.com/dev
 3. An interactive lesson in a page.
 
 == Changelog ==
+
+= 1.0.1 =
+* Plugin name shortened to QuizByt for the WordPress.org directory. Tested with WordPress 7.1.
 
 = 1.0.0 =
 * First release: block, shortcode, settings picker, quizzes and lessons by class, subject and topic.
