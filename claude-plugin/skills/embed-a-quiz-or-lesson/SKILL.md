@@ -5,7 +5,7 @@ description: Use when someone wants a quiz, a lesson or practice questions on th
 
 # Put a QuizByt quiz or lesson on a website
 
-QuizByt has a free self-marking quiz for every topic and a free interactive lesson for most topics, for Class 1 to 10, IGCSE, O Level and A Level, in Mathematics, Science, English, Computer Science, Physics, Chemistry and Biology. Anyone may embed them: readers need no account, the embed sets no cookies, and no API key is involved.
+QuizByt has a free self-marking quiz for every topic and a free interactive lesson for most topics, for Class 1 to 10, IGCSE, O Level and A Level, in Mathematics, Science, English, Computer Science, Physics, Chemistry and Biology. Anyone may embed them: readers need no account, and the embed sets no cookies.
 
 ## Steps
 
@@ -26,5 +26,4 @@ QuizByt has a free self-marking quiz for every topic and a free interactive less
 ## Rules
 
 - Keep the credit line ("Quiz by QuizByt" or "Lesson by QuizByt", linked). The script and the plugin add it; with the plain iframe, keep the `<p>` that comes with it.
-- Never put a QuizByt API key in a web page. Embeds need none.
 - More quizzes per topic, or a school's own quizzes, need a free teacher or school account at https://app.quizbyt.com/embed.

@@ -5,17 +5,17 @@ description: Use when a developer wants to use QuizByt quizzes inside their own 
 
 # Build with the QuizByt API
 
-The API returns QuizByt's self-marking quizzes as JSON. Full reference: https://github.com/drupalmind/quizbyt-embed/blob/main/docs/api.md (live: https://app.quizbyt.com/developer/docs). If the user only wants quizzes or lessons shown on a web page, the embed needs no key: use the embed-a-quiz-or-lesson skill instead.
+The API returns QuizByt's self-marking quizzes as JSON. Full reference: https://github.com/drupalmind/quizbyt-embed/blob/main/docs/api.md (live: https://app.quizbyt.com/developer/docs). If the user only wants quizzes or lessons shown on a web page, the embed needs no sign-up: use the embed-a-quiz-or-lesson skill instead.
 
 ## The essentials
 
-- **Base address:** `https://app.quizbyt.com/api/v1` on the prod and prestige plans, `https://app.quizbyt.com/api/v1/beta` on the free beta plan. Keys come from https://app.quizbyt.com/developer/register.
+- **Base address:** `https://app.quizbyt.com/api/v1` on the prod and prestige plans, `https://app.quizbyt.com/api/v1/beta` on the free beta plan. Developers register at https://app.quizbyt.com/developer/register.
 - **Access:** each developer registers their site and is given access on their QuizByt dashboard. How to send it with a request is in the API reference; follow it exactly.
 - **Domain binding:** access works only for the site the developer registered and its subdomains; server-side calls name that site in a `Referer` header. Otherwise: `403 wrong_domain`.
-- **Endpoints:** `GET /me`, `GET /classes`, `GET /subjects`, `GET /quizzes` (filters `class`, `subject`, `topic`, `level`, `q`, `page`, `per_page` up to 50), `GET /quizzes/{id}` (questions, options, `answer`, `explanation`, `attribution`, `quota`), `GET /quizzes/next?class=&subject=` (one quiz this key has not had).
+- **Endpoints:** `GET /me`, `GET /classes`, `GET /subjects`, `GET /quizzes` (filters `class`, `subject`, `topic`, `level`, `q`, `page`, `per_page` up to 50), `GET /quizzes/{id}` (questions, options, `answer`, `explanation`, `attribution`, `quota`), `GET /quizzes/next?class=&subject=` (one quiz this developer has not had yet).
 - **Quotas:** new quizzes per class and subject are limited by plan (beta 3 ever, prod 20 a month, prestige 50 a month). A quiz already fetched is free to fetch again, so cache by id. Lists never count.
 - **Rate limits:** 60 a minute, 2,000 a day. Errors are JSON with `error` and `message`: `401 unauthorized`, `403 wrong_domain`, `400 bad_request`, `404 not_found`, `404 library_done`, `429 rate_limited`, `429 quota_month`, `429 quota_beta`.
-- **The ready-made player:** every quiz has an `embed_url` for an iframe or a web view; no key goes to the browser.
+- **The ready-made player:** every quiz has an `embed_url` for an iframe or a web view, safe to put in a page.
 
 ## When writing code
 
