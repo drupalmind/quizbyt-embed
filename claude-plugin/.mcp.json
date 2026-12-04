@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quizbyt": {
+      "type": "http",
+      "url": "https://app.quizbyt.com/mcp"
+    }
+  }
+}

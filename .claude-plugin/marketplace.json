@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "quizbyt",
+  "description": "QuizByt for Claude: find school topics, put free quizzes and interactive lessons on any website, and build with the QuizByt API.",
+  "owner": {
+    "name": "QuizByt",
+    "email": "info@quizbyt.com"
+  },
+  "plugins": [
+    {
+      "name": "quizbyt",
+      "description": "Find QuizByt topics for Class 1 to 10, IGCSE, O Level and A Level, get the code to embed a free quiz or interactive lesson on any site or WordPress blog, and write code against the QuizByt API.",
+      "source": "./claude-plugin",
+      "category": "education",
+      "homepage": "https://github.com/drupalmind/quizbyt-embed"
+    }
+  ]
+}

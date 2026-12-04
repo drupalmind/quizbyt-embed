@@ -1,5 +1,9 @@
 # Changelog
 
+## Claude plugin 1.0.0 (December 2026)
+
+- The QuizByt plugin for Claude: the QuizByt MCP server and three skills (embed a quiz or lesson, teach a topic, build with the API). Install with `/plugin install quizbyt --marketplace drupalmind/quizbyt-embed`.
+
 ## 1.0.1 (December 2026)
 
 - Plugin name shortened to QuizByt for the WordPress.org directory; tested up to WordPress 7.1.

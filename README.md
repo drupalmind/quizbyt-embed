@@ -17,6 +17,7 @@ A school's Class 1 maths page with a QuizByt lesson and quiz, each added with tw
 | A WordPress site | The plugin: a block, a shortcode and a picker | [`wordpress/quizbyt`](wordpress/quizbyt/) |
 | Any other site (Wix, Squarespace, Blogger, Google Sites, plain HTML) | One script tag | [docs/embed.md](docs/embed.md#2-one-script-tag-for-any-site) |
 | A site that blocks scripts | A plain iframe | [docs/embed.md](docs/embed.md#3-a-plain-iframe) |
+| Claude (Claude Code, desktop or claude.ai) | The QuizByt plugin, or the MCP connector | [Use QuizByt in Claude](#use-quizbyt-in-claude) |
 | An app or a learning platform | The JSON API, with samples in nine languages | [docs/api.md](docs/api.md) |
 
 ## Quick start
@@ -37,6 +38,27 @@ A school's Class 1 maths page with a QuizByt lesson and quiz, each added with tw
 
 **Find a topic:** every class, subject and topic id is listed in [`catalog.json`](https://app.quizbyt.com/embed/catalog.json). The WordPress plugin and [app.quizbyt.com/embed](https://app.quizbyt.com/embed) have pickers, so you don't have to read it yourself.
 
+## Use QuizByt in Claude
+
+The QuizByt plugin for Claude finds topics, writes the embed code for your site, plans lessons from QuizByt material, and helps developers with the API. It uses the QuizByt MCP server at `https://app.quizbyt.com/mcp`, which is read-only and needs no account or key.
+
+**Claude Code:**
+
+```
+/plugin install quizbyt --marketplace drupalmind/quizbyt-embed
+```
+
+On older versions, add the marketplace first: `/plugin marketplace add drupalmind/quizbyt-embed`, then `/plugin install quizbyt@quizbyt`.
+
+**Claude desktop or claude.ai:** go to Settings > Connectors > Add custom connector, and enter `https://app.quizbyt.com/mcp`.
+
+Then ask, for example:
+- "Put a Class 3 fractions quiz on my WordPress blog."
+- "Plan a week on photosynthesis for O Level biology, with a lesson and a quiz each day."
+- "Write a Python script that lists QuizByt quizzes for Class 5 maths."
+
+It has three skills: `embed-a-quiz-or-lesson`, `teach-a-topic` and `build-with-the-api`. The plugin lives in [`claude-plugin/`](claude-plugin/).
+
 ## Install the WordPress plugin
 
 1. Download this repository as a zip, or clone it.
@@ -48,6 +70,7 @@ A school's Class 1 maths page with a QuizByt lesson and quiz, each added with tw
 
 ```
 wordpress/quizbyt/   the WordPress plugin (PHP, no build step)
+claude-plugin/       the Claude plugin: MCP server and three skills
 embed/               embed.js, the one-line script for any site
 docs/embed.md        every way to embed, with all the options
 docs/api.md          the full JSON API reference
