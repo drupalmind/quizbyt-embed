@@ -1,5 +1,7 @@
 # QuizByt embed
 
+[![mcptry](https://mcptry.com/badge/io.github.drupalmind/quizbyt)](https://mcptry.com/servers/io.github.drupalmind/quizbyt)
+
 Free, self-marking quizzes and interactive lessons from [QuizByt](https://app.quizbyt.com) on your own website. Give a class, a subject and a topic, and you get a quiz or a lesson your students can use right on your page. They need no account, you need no API key, and the embed sets no cookies.
 
 It covers Class 1 to 10, IGCSE, O Level and A Level, in Mathematics, Science, English, Computer Science, Physics, Chemistry and Biology.
