@@ -44,15 +44,16 @@ A school's Class 1 maths page with a QuizByt lesson and quiz, each added with tw
 
 The QuizByt plugin for Claude finds topics, writes the embed code for your site, plans lessons from QuizByt material, and helps developers with the API. It uses the QuizByt MCP server at `https://app.quizbyt.com/mcp`, which is read-only and needs no account or key. See [docs/mcp.md](docs/mcp.md) for its tools.
 
-**Claude Code:**
+**Claude Code:** add this repository as a marketplace, then install the plugin.
 
 ```
-/plugin install quizbyt --marketplace drupalmind/quizbyt-embed
+/plugin marketplace add drupalmind/quizbyt-embed
+/plugin install quizbyt@quizbyt
 ```
 
-On older versions, add the marketplace first: `/plugin marketplace add drupalmind/quizbyt-embed`, then `/plugin install quizbyt@quizbyt`.
+**Claude desktop app:** open **Plugins**, choose **Add**, add a marketplace, and enter `drupalmind/quizbyt-embed`. Then install **QuizByt** from the list. Until it is listed in the Claude plugin directory, the app shows it as "Installed locally" by "Unknown developer". That is normal for plugins added from GitHub.
 
-**Claude desktop or claude.ai:** go to Settings > Connectors > Add custom connector, and enter `https://app.quizbyt.com/mcp`.
+**Connector only (claude.ai or the desktop app):** go to Settings > Connectors > Add custom connector, and enter `https://app.quizbyt.com/mcp`. This gives you the tools without the three skills.
 
 Then ask, for example:
 - "Put a Class 3 fractions quiz on my WordPress blog."
