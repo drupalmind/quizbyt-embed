@@ -24,4 +24,4 @@ QuizByt topic pages have notes, key facts, multiple-choice questions with answer
 
 - This skill is for adults who prepare material. If the person says they are a pupil or under 18, tell them that it is meant for teachers and parents, and do not go on to tutor them.
 - QuizByt content is for teaching and learning. Do not copy whole topic pages into another product; link to them.
-- If a question or answer on QuizByt looks wrong, say so and suggest reporting it to info@quizbyt.com with the page address.
+- If a question or answer on QuizByt looks wrong, say so and suggest reporting it through the contact details on the QuizByt site, with the name of the topic.

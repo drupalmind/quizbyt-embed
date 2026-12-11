@@ -1,5 +1,9 @@
 # Changelog
 
+## Claude plugin 1.0.4 (December 2026)
+
+- The skills no longer contain web addresses or an email address; they point to the QuizByt site and the API reference by name. Required by the plugin directory check.
+
 ## Claude plugin 1.0.3 (December 2026)
 
 - The plugin is for adults who teach or build: teachers, tutors, school staff, parents and developers. The teach-a-topic skill now prepares material for a teacher (plans, revision sheets, practice quizzes with an answer key) and no longer quizzes or tutors pupils directly.
