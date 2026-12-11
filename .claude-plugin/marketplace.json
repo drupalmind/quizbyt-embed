@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "quizbyt",
-      "description": "Find QuizByt topics for Class 1 to 10, IGCSE, O Level and A Level, get the code to embed a free quiz or interactive lesson on any site or WordPress blog, and write code against the QuizByt API.",
+      "description": "For teachers, school staff and developers: find QuizByt topics for Class 1 to 10, IGCSE, O Level and A Level, get the code to embed a free quiz or interactive lesson on any site or WordPress blog, and write code against the QuizByt API.",
       "source": "./claude-plugin",
       "category": "education",
       "homepage": "https://github.com/drupalmind/quizbyt-embed"

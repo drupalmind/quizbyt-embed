@@ -1,5 +1,9 @@
 # Changelog
 
+## Claude plugin 1.0.3 (December 2026)
+
+- The plugin is for adults who teach or build: teachers, tutors, school staff, parents and developers. The teach-a-topic skill now prepares material for a teacher (plans, revision sheets, practice quizzes with an answer key) and no longer quizzes or tutors pupils directly.
+
 ## Claude plugin 1.0.0 (December 2026)
 
 - The QuizByt plugin for Claude: the QuizByt MCP server and three skills (embed a quiz or lesson, teach a topic, build with the API). Install with `/plugin install quizbyt --marketplace drupalmind/quizbyt-embed`.

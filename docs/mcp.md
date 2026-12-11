@@ -26,7 +26,7 @@ All four tools are read-only, change nothing and give the same answer each time.
 ## Things to ask
 
 - "Find O Level physics topics on electromagnetism and summarise the key facts."
-- "Quiz me on photosynthesis, one question at a time."
+- "Write a 10-question practice quiz on photosynthesis for my O Level class, with an answer key."
 - "Plan a week on fractions for Class 4, with a lesson and a quiz each day."
 - "Give me the code to put a Class 1 subtraction lesson on my WordPress blog."
 
